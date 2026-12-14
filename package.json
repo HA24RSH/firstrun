@@ -1,0 +1,21 @@
+{
+  "name": "firstrun",
+  "version": "0.1.0",
+  "description": "An open-source CLI for verifying repository setup in clean, reproducible environments.",
+  "license": "MIT",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/HA24RSH/firstrun.git"
+  },
+  "bugs": {
+    "url": "https://github.com/HA24RSH/firstrun/issues"
+  },
+  "homepage": "https://github.com/HA24RSH/firstrun#readme",
+  "keywords": [
+    "developer-tools",
+    "cli",
+    "onboarding",
+    "setup-validation"
+  ]
+}
